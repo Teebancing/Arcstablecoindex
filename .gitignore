@@ -1,0 +1,23 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+
+# Environment
+.env
+
+# Deployment outputs (commit these to track deployed addresses)
+# deployments/*.json  <-- intentionally NOT ignored
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
